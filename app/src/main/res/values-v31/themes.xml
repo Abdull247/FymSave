@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.FymSave.Splash" parent="Theme.FymSave.Splash.Base">
+        <item name="android:windowSplashScreenBackground">@color/black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
+    </style>
+</resources>
